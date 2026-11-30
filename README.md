@@ -1,4 +1,4 @@
-Open repo and run "make" in terminal to compile everything. Ignore warnings.
+Download and open repo. Run "make" in terminal to compile everything. Ignore warnings.
 
 -------------------------------
 
