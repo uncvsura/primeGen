@@ -37,7 +37,7 @@ BITSIEVE_DEPS = algorithms/Sieves/BitSieves/SSieveBitArray.c
 BITSIEVEV2_DEPS = algorithms/Sieves/BitSieves/BitSieveV2.c
 COMETSIEVE_DEPS = $(BITSIEVEV2_DEPS) algorithms/Goldbach/cometSieve.c
 
-all: bitSieve primeGen pairFind comet cometSieve
+all: bitSieve primeGen pairFind comet
 
 bitSieve: main/bitSieveMain.c $(BITSIEVEV2_DEPS)
 	$(CC) $(CFLAGS) $(LDFLAGS) $^ -o $@ $(LDLIBS)
