@@ -30,7 +30,7 @@ Input an even number, choose whether or not to print all the pairs. The program 
 
 -------------------------------
 
-Run "./cometSieve" to start the Goldbach Comet algorithm.
+Run "./comet" to start the Goldbach Comet algorithm.
 
 This algorithm computes the number of goldbach pairs of every even number up to the input n.
 
