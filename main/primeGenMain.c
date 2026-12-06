@@ -10,7 +10,7 @@ int main(void){
 
     num = pow(10,power);
 
-    bool *primes = malloc(num-1);
+    bool *primes = malloc(num+1);
     
     uint32_t p_count;
 
@@ -23,7 +23,7 @@ int main(void){
     
     p_count = priminatorv8(primes,num,print);
 
-    printf("\n\u03C0(%d) = %d\n", num, p_count);
+    printf("\u03C0(%d) = %d\n", num, p_count);
 
     free(primes);
     primes = NULL;

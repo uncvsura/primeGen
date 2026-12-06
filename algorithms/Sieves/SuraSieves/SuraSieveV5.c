@@ -5,34 +5,36 @@ uint32_t priminatorv8(bool *primes, uint32_t n, bool print){
     uint32_t p_count = 0;
     uint32_t i = 0;
 
-    uint32_t size = n-1;
+    uint32_t size = n+1;
+
+    primes[0] = true;
+    primes[1] = true;
 
     while(i<size){
 
         if(!primes[i]){
 
-            uint32_t val = i+2;
             p_count++;
 
-            if(print){printf("%d\n",val);}
+            if(print){printf("%d\n",i);}
 
 
-            if(val<sqrt(n)+1){
+            if(i<sqrt(n)+1){
 
-                uint32_t k = val;
-                if(val==2){
+                uint32_t k = i;
+                if(i==2){
                     while(k<<1<n+1){
-                        primes[(k<<1)-2]=true;
+                        primes[(k<<1)]=true;
                         k++;
                     }
-                }else if (val==3){
-                    while(k*val<n+1){
-                        primes[k*3-2]=true;
+                }else if (i==3){
+                    while(k*i<n+1){
+                        primes[k*3]=true;
                         k+=2;
                     }
-                }else if(val==5){
-                    while(k*val<n+1){
-                        primes[val*k-2]=true;
+                }else if(i==5){
+                    while(k*i<n+1){
+                        primes[i*k]=true;
                         if(k%6==1){
                             k+=4;
                         }else{
@@ -40,8 +42,8 @@ uint32_t priminatorv8(bool *primes, uint32_t n, bool print){
                         }
                     }
                 }else{
-                    while(k*val<n+1){
-                        primes[val*k-2]=true;
+                    while(k*i<n+1){
+                        primes[i*k]=true;
                         if(k%30==1||k%30==23){
                             k+=6;
                         }

@@ -5,7 +5,7 @@ int main(void){
     printf("Enter even number:\n");
     scanf("%d",&num);
 
-    cometMaker(num);
+    comet2(num);
 
     return 0;
 }

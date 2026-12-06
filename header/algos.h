@@ -21,6 +21,6 @@ uint64_t priminatorv10(uint8_t *primes, uint64_t n, bool print);
 
 uint64_t priminatorv11(uint8_t *primes, uint64_t n, bool print);
 
-void cometSieve(uint32_t n);
+void comet2(uint32_t n);
 
 #endif
