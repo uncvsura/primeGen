@@ -52,6 +52,6 @@ comet: main/cometMain.c $(COMET_DEPS)
 	$(CC) $(CFLAGS) $(LDFLAGS) $^ -o $@ $(LDLIBS)
 
 clean:
-	rm -f primeGen pairFind comet bitSieve cometSieve
+	rm -f primeGen pairFind comet bitSieve
 
 .PHONY: all clean
