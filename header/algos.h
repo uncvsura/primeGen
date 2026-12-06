@@ -23,4 +23,6 @@ uint64_t priminatorv11(uint8_t *primes, uint64_t n, bool print);
 
 void comet2(uint32_t n);
 
+void comet3(uint32_t n);
+
 #endif

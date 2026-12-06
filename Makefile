@@ -37,6 +37,7 @@ BITSIEVE_DEPS = algorithms/Sieves/BitSieves/SSieveBitArray.c
 BITSIEVEV2_DEPS = algorithms/Sieves/BitSieves/BitSieveV2.c
 BITSIEVEV3_DEPS = algorithms/Sieves/BitSieves/BitSieveV3.c
 COMETV2_DEPS = $(SIEVE_DEPS) algorithms/Goldbach/cometV2.c
+COMETV3_DEPS = $(SIEVE_DEPS) algorithms/Goldbach/cometV3.c
 
 all: bitSieve primeGen pairFind comet
 
@@ -49,7 +50,7 @@ primeGen: main/primeGenMain.c $(SIEVE_DEPS)
 pairFind: main/pairFindMain.c $(GOLD_DEPS)
 	$(CC) $(CFLAGS) $(LDFLAGS) $^ -o $@ $(LDLIBS)
 
-comet: main/cometMain.c $(COMETV2_DEPS)
+comet: main/cometMain.c $(COMETV3_DEPS)
 	$(CC) $(CFLAGS) $(LDFLAGS) $^ -o $@ $(LDLIBS)
 
 clean:

@@ -1,7 +1,5 @@
 #include "algos.h"
 
-#include "algos.h"
-
 void setBit(uint8_t *x, int i){*x = *x | (1<<i);}
 
 void clearBit(uint8_t *x, int i){*x = *x & ~(1<<i);}
