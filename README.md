@@ -1,4 +1,6 @@
-Open repo and run "make" in terminal to compile everything. Ignore warnings.
+Download and open repo. Run "make" in terminal to compile everything. Ignore warnings.
+
+-------------------------------
 
 Run "./bitSieve" to start efficient prime generating algorithm.
 
@@ -9,3 +11,27 @@ For example: inputting 9 will generate all primes up to 10^9 = 1 billion, and it
 It will also ask whether you want to print the list of primes, 1 for yes, 0 for no. Be warned that printing takes a while.
 
 Rule of thumb: you need N bits of RAM to generate primes up to N. Generating primes up to 10 billion will require approximately 1.25 GB of RAM. Proceed with caution.
+
+-------------------------------
+
+Run "./primeGen" to start space-inefficient prime generating algorithm.
+
+Same as before, but will cost 8 times as much RAM.
+
+-------------------------------
+
+Run "./pairFind" to start Goldbach pairfinding algorithm.
+
+A Goldbach pair of an even number n is of the form (p1,p2) such that p1 + p2 = n, and p1 and p2 are prime numbers.
+
+The goldbach conjecture is the statement every even number has at least one Goldbach pair, it has not been proven yet.
+
+Input an even number, choose whether or not to print all the pairs. The program will output G(n) = # where # is the number of Goldbach pairs that n has, if you find that says 0, the conjecture is false!
+
+-------------------------------
+
+Run "./comet" to start the Goldbach Comet algorithm.
+
+This algorithm computes the number of goldbach pairs of every even number up to the input n.
+
+The numbers will be printed out of order due to multithreading, but all results are correct.
