@@ -22,7 +22,7 @@ void comet2(uint32_t n){
     }
 
     for(uint32_t i = 0; i < n/2+1; i++){
-        printf("%u:%d| ",2*i,pairCounts[i]);
+        printf("%d ",pairCounts[i]);
     }
 
     free(pairCounts);
