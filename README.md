@@ -33,5 +33,3 @@ Input an even number, choose whether or not to print all the pairs. The program 
 Run "./comet" to start the Goldbach Comet algorithm.
 
 This algorithm computes the number of goldbach pairs of every even number up to the input n.
-
-The numbers will be printed out of order due to multithreading, but all results are correct.
