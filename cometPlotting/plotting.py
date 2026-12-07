@@ -4,7 +4,7 @@ import matplotlib.pyplot as plt
 dataPath = "/Users/venkatakanishksura/primeGen/cometPlotting/cometPlotData.txt"
 
 pairCounts = np.loadtxt(dataPath, unpack=True, delimiter=" ", dtype=np.int32)
-evens = list(range(0,1000001,2))
+evens = list(range(0,10000001,2))
 
 plt.text(
     0.02, 0.98, "Inspired by Richard Tobin's Goldbach Comet",
