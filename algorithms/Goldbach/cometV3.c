@@ -28,13 +28,14 @@ void comet3(uint32_t n){
         p1 = prime_array[i];
         for(uint32_t j = i; j < pcount; j++){
             p2 = prime_array[j];
-            // printf("(%d,%d)\n",p1,p2);
             pairCounts[(p1+p2)/2]++;
         }
     }
 
-    for(uint32_t i = 0; i < n/2+1; i++){
-        printf("%d ",pairCounts[i]);
+    FILE *data = fopen("cometPlotting/cometPlotData.txt","w");
+    fprintf(data,"%d",pairCounts[0]);
+    for(uint32_t i = 1; i < n/2+1; i++){
+        fprintf(data," %d",pairCounts[i]);
     }
 
     free(pairCounts);
