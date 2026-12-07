@@ -6,7 +6,7 @@ int main(void){
     // printf("Enter even number:\n");
     // scanf("%d",&num);
 
-    num = 2000000;
+    num = 3000000;
 
     comet3(num);
 
