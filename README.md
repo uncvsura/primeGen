@@ -36,4 +36,4 @@ This algorithm computes the number of goldbach pairs of every even number up to 
 
 -------------------------------
 
-Open the cometPlotting folder to view several plots of Goldbach's Comet, with n on the x axis and the number of Goldbach pairs n has on the y axis. Visualization inspired by Richard Tobin.
+Open the cometPlotting folder to view several plots of Goldbach's Comet, with n on the x axis and the number of Goldbach pairs n has on the y axis. Visualization inspired by [Richard Tobin's Goldbach Comet](https://www.cogsci.ed.ac.uk/~richard/goldbach.html).
